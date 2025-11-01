@@ -13,8 +13,6 @@ This project visualizes annual precipitation data for Columbia, South Carolina o
 
 ---
 
----
-
 ## Dependencies
 
 - Python 3.9+
