@@ -1,0 +1,10 @@
+# Python dependencies for Columbia SC Precipitation Project
+
+pandas>=2.0.0
+numpy>=1.24
+geopandas>=1.1.0
+shapely>=2.1.0
+matplotlib>=3.5
+contextily>=1.6.0
+meteostat>=1.7.0
+pyproj>=3.5
